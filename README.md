@@ -15,7 +15,6 @@ Hi, I'm Stephen. I design and build products people enjoy using, from the first 
 | Project | What it is |
 | --- | --- |
 | **Astral** | Payroll and HR for Philippine businesses, with SSS, PhilHealth, Pag-IBIG and BIR tax built in, editable payslips and approvals that match how a company works. |
-| **Harbinger** | A small tool that turns a day's tasks into end-of-day reports, overtime requests and the monthly timesheet, so the paperwork matches the work. |
 | **Flux** | Inventory management that tracks stock, asset movement, procurement and warehouse work in real time. |
 | **Chrono** | Project management and issue tracking for agile teams: tickets, custom workflows, sprint planning and real-time collaboration. |
 | **Pulse** | Recruitment and HR: sourcing candidates, applicant pipelines, hiring workflows and employee onboarding. |
