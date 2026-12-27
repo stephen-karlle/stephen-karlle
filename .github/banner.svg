@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <radialGradient id="light" cx="600" cy="340" r="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#97bcff" stop-opacity="0.9"/>
+      <stop offset="0.28" stop-color="#4a7dff" stop-opacity="0.7"/>
+      <stop offset="0.52" stop-color="#2143d6" stop-opacity="0.45"/>
+      <stop offset="0.78" stop-color="#17296f" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#0d1740" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx="600" cy="320" r="1" gradientTransform="translate(600 320) scale(260 46) translate(-600 -320)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="0.42" stop-color="#f0f6ff" stop-opacity="0.5"/>
+      <stop offset="0.72" stop-color="#c2d8ff" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#669aff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#97bcff" stroke-opacity="0.06"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="#030712"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#light)"/>
+    <rect width="1200" height="320" fill="url(#core)"/>
+    <text x="600" y="138" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="600" letter-spacing="-1.5" fill="#ffffff">Stephen Karlle</text>
+    <text x="600" y="184" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#c2d8ff">UI/UX Designer and Frontend Developer</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+</svg>
