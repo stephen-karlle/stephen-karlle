@@ -1,15 +1,11 @@
 <p align="center">
-  <img src=".github/hero.svg" alt="Stephen Karlle, UI/UX Designer and Frontend Developer. An ASCII portrait in profile, built from gray characters." width="100%" />
+  <img src=".github/terminal.svg" alt="A terminal running whoami. Stephen Karlle, UI/UX Designer and Frontend Developer at Radix Systems Services Corporation. Projects: Astral, Flux, Chrono, Pulse, Arcane, Cloudsmiles, SkillSwap and Thomazy. Stack: TypeScript, React, Next.js, Tailwind CSS, NestJS, Node.js, PostgreSQL and Docker." width="100%" />
 </p>
 
 <p align="center">
   <a href="https://karlle.vercel.app">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/stephen-karlle">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:karlledstephen@gmail.com">Email</a>
-</p>
-
-<p align="center">
-  <img src=".github/projects.svg" alt="Projects: Astral, Flux, Chrono, Pulse, Arcane, Cloudsmiles, SkillSwap and Thomazy. Stack: TypeScript, React, Next.js, Tailwind CSS, NestJS, Node.js, PostgreSQL and Docker." width="100%" />
 </p>
 
 <details>
