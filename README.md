@@ -1,5 +1,8 @@
 <p align="center">
-  <img src=".github/terminal.svg" alt="A terminal running whoami. Stephen Karlle, UI/UX Designer and Frontend Developer at Radix Systems Services Corporation. Projects: Astral, Flux, Chrono, Pulse, Arcane, Cloudsmiles, SkillSwap and Thomazy. Stack: TypeScript, React, Next.js, Tailwind CSS, NestJS, Node.js, PostgreSQL and Docker." width="100%" />
+  <picture>
+    <source media="(max-width: 767px)" srcset=".github/terminal.gif" />
+    <img src=".github/terminal.svg" alt="A terminal running whoami. Stephen Karlle, UI/UX Designer and Frontend Developer at Radix Systems Services Corporation. Projects: Astral, Flux, Chrono, Pulse, Arcane, Cloudsmiles, SkillSwap and Thomazy. Stack: TypeScript, React, Next.js, Tailwind CSS, NestJS, Node.js, PostgreSQL and Docker." width="100%" />
+  </picture>
 </p>
 
 <p align="center">
