@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/banner.svg" alt="Stephen Karlle, UI/UX Designer and Frontend Developer" width="100%" />
+  <img src=".github/hero.svg" alt="Stephen Karlle, UI/UX Designer and Frontend Developer. An ASCII portrait in profile, built from gray characters." width="100%" />
 </p>
 
 <p align="center">
@@ -8,9 +8,16 @@
   <a href="mailto:karlledstephen@gmail.com">Email</a>
 </p>
 
-Hi, I'm Stephen. I design and build products people enjoy using, from the first sketch to the code that ships it. I work as a frontend developer at Radix Systems Services Corporation, and on the side I build my own products.
+<p align="center">
+  <img src=".github/projects.svg" alt="Projects: Astral, Flux, Chrono, Pulse, Arcane, Cloudsmiles, SkillSwap and Thomazy. Stack: TypeScript, React, Next.js, Tailwind CSS, NestJS, Node.js, PostgreSQL and Docker." width="100%" />
+</p>
 
-## What I'm building
+<details>
+<summary>Read it as text</summary>
+
+<br />
+
+Hi, I'm Stephen. I design and build products people enjoy using, from the first sketch to the code that ships it. I work as a frontend developer at Radix Systems Services Corporation, and on the side I build my own products.
 
 | Project | What it is |
 | --- | --- |
@@ -23,17 +30,8 @@ Hi, I'm Stephen. I design and build products people enjoy using, from the first 
 | **SkillSwap** | A place to trade skills: teach what you know, learn what you don't. Being rebuilt. |
 | **Thomazy** | Barangay services online for Santo Tomas, Pampanga: document requests, payments and reports in one place. Being rebuilt. |
 
-## What I work with
+**Stack:** TypeScript, React, Next.js, Tailwind CSS, NestJS, Node.js, PostgreSQL, Docker
 
-![TypeScript](https://img.shields.io/badge/TypeScript-030712?style=flat-square&logo=typescript&logoColor=669aff)
-![React](https://img.shields.io/badge/React-030712?style=flat-square&logo=react&logoColor=669aff)
-![Next.js](https://img.shields.io/badge/Next.js-030712?style=flat-square&logo=nextdotjs&logoColor=ffffff)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-030712?style=flat-square&logo=tailwindcss&logoColor=669aff)
-![NestJS](https://img.shields.io/badge/NestJS-030712?style=flat-square&logo=nestjs&logoColor=669aff)
-![Node.js](https://img.shields.io/badge/Node.js-030712?style=flat-square&logo=nodedotjs&logoColor=669aff)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-030712?style=flat-square&logo=postgresql&logoColor=669aff)
-![Docker](https://img.shields.io/badge/Docker-030712?style=flat-square&logo=docker&logoColor=669aff)
-
----
+</details>
 
 <sub>This repository is also the code for [my portfolio](https://karlle.vercel.app). How it's built and how to add a project: [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).</sub>
