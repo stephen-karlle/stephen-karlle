@@ -1,11 +1,10 @@
 import { BEHANCE_URL, GITHUB_URL, LINKEDIN_URL, STUDIO } from "@/lib/site";
 
 export const MENU_LINKS = [
-  { name: "Work", section: "work" },
-  { name: "Experience", section: "experience" },
-  { name: "Projects", section: "projects", isWideOnly: true },
+  { name: "Projects", section: "projects" },
   { name: "Skills", section: "skills" },
-  { name: "Reviews", section: "reviews" },
+  { name: "About", section: "about" },
+  { name: "Reviews", section: "reviews", isWideOnly: true },
 ];
 
 export const SOCIAL_LINKS = [

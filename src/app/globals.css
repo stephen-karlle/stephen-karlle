@@ -1,11 +1,11 @@
 @import "tailwindcss";
-@import "@fontsource-variable/funnel-display";
+@import "@fontsource-variable/newsreader/opsz.css";
 @import "@fontsource-variable/funnel-sans";
 @import "./motion.css";
 
 @theme {
   --font-sans: "Funnel Sans Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Funnel Display Variable", "Funnel Sans Variable", ui-sans-serif, sans-serif;
+  --font-display: "Newsreader Variable", ui-serif, Georgia, serif;
 
   --color-page: #14121d;
   --color-night: #0e0a17;
@@ -42,12 +42,27 @@
   --color-brand-800: #5b21b6;
   --color-brand-900: #4c1d95;
   --color-brand-950: #2e1065;
+  --color-light: var(--color-brand-500);
+  --color-light-deep: var(--color-brand-700);
 
-  --radius-panel: 28px;
   --breakpoint-nav: 52rem;
   --breakpoint-wide: 75rem;
   --ease-smooth: cubic-bezier(0.2, 0.8, 0.2, 1);
   --ease-draw: cubic-bezier(0.6, 0, 0.2, 1);
+}
+
+@theme inline {
+  --animate-marquee: marquee var(--duration) infinite linear;
+  --animate-meteor: meteor 5s linear infinite;
+  --animate-spin-slow: spin 90s linear infinite;
+  --animate-drift: drift 6s ease-in-out infinite;
+  --animate-rise: rise 0.5s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  --animate-lift-in: lift-in 0.45s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  --animate-flare-swell: flare-swell 7s ease-in-out infinite;
+  --animate-flare-sway: flare-sway 9s ease-in-out infinite;
+  --animate-hologram: hologram 6s ease-in-out infinite;
+  --animate-breathe: breathe 5s ease-in-out infinite;
+  --animate-spark: spark 5s linear infinite;
 }
 
 @layer base {
@@ -68,7 +83,7 @@
   h2,
   h3 {
     font-family: var(--font-display);
-    font-weight: 500;
+    font-weight: 400;
     text-wrap: balance;
   }
 
@@ -99,48 +114,56 @@
 }
 
 @layer components {
+  .project-scene {
+    --spacing: calc(100cqw / 300);
+    --text-xs: calc(100cqw / 92);
+    --text-sm: calc(100cqw / 80);
+    --text-base: calc(100cqw / 72);
+    --text-lg: calc(100cqw / 63);
+    --text-xl: calc(100cqw / 54);
+    --text-2xl: calc(100cqw / 46);
+    --radius-md: calc(100cqw / 160);
+    --radius-lg: calc(100cqw / 110);
+    --radius-xl: calc(100cqw / 85);
+  }
+
+  @media (min-width: 64rem) {
+    .project-board,
+    .project-ground {
+      transform: matrix(0.8521, -0.1543, 0.4296, 0.752, 0, 0);
+    }
+  }
+
+  .panel-glow {
+    box-shadow:
+      inset 0 -2px 5px color-mix(in srgb, var(--color-brand-300) 80%, transparent),
+      inset 0 -12px 26px color-mix(in srgb, var(--color-brand-500) 70%, transparent),
+      inset 0 -36px 60px color-mix(in srgb, var(--color-brand-700) 66%, transparent),
+      inset 0 -80px 110px color-mix(in srgb, var(--color-brand-900) 70%, transparent);
+    mask-image: linear-gradient(to bottom, transparent 58%, black 92%);
+  }
+
+  .panel-core {
+    background-image: radial-gradient(
+      50% 100% at 50% 100%,
+      rgb(255 255 255 / 0.72),
+      color-mix(in srgb, var(--color-brand-50) 50%, transparent) 30%,
+      color-mix(in srgb, var(--color-brand-200) 26%, transparent) 58%,
+      transparent
+    );
+  }
+
+  .compass {
+    bottom: 64px;
+    transform: perspective(1400px) rotateX(68deg);
+    transform-origin: 50% 100%;
+    mask-image: linear-gradient(transparent 70%, black 92%);
+  }
+
   .page-light {
     background:
       radial-gradient(1500px 760px at 50% -60px, rgb(167 139 250 / 0.26), rgb(167 139 250 / 0.07) 52%, transparent 78%),
       linear-gradient(165deg, #221d36 0, var(--color-page) 900px);
-  }
-
-  .panel {
-    border: 1px solid transparent;
-    border-radius: var(--radius-panel);
-    background:
-      linear-gradient(165deg, #353049 0%, #221f31 44%, #191724 100%) padding-box,
-      linear-gradient(140deg, #ddd6fe 0%, #6d62a3 16%, #3a3550 42%, #3a3550 66%, #a78bfa 100%) border-box;
-  }
-
-  .outlined {
-    outline: 1px solid rgb(255 255 255 / 0.15);
-    outline-offset: 8px;
-    transition:
-      outline-color 0.25s ease,
-      outline-offset 0.25s ease;
-  }
-
-  a.outlined:hover {
-    outline-color: rgb(255 255 255 / 0.5);
-    outline-offset: 6px;
-  }
-
-  .glass {
-    background: linear-gradient(180deg, rgb(68 61 108 / 0.5), rgb(23 18 33 / 0.66));
-    box-shadow:
-      inset 0 0 0 1px rgb(255 255 255 / 0.12),
-      inset 0 1px 0 rgb(255 255 255 / 0.3),
-      inset 0 -10px 20px rgb(255 255 255 / 0.03),
-      0 18px 40px rgb(0 0 0 / 0.4);
-    backdrop-filter: blur(22px) saturate(1.7);
-  }
-
-  .badge {
-    border: 1px solid transparent;
-    background:
-      linear-gradient(180deg, #453f69 0%, #302b47 55%, #272239 100%) padding-box,
-      linear-gradient(110deg, #f5f3ff, #61569a 32%, #302b47 62%, #c4b5fd) border-box;
   }
 
   .btn-lilac {
@@ -171,8 +194,14 @@
   padding-bottom: 0.1em;
 }
 
-@utility light-below {
-  background-image: radial-gradient(90% 90% at 50% 112%, rgb(167 139 250 / 0.36), rgb(167 139 250 / 0.09) 62%, transparent);
+@utility glow {
+  background-image: radial-gradient(
+    closest-side,
+    var(--glow),
+    color-mix(in srgb, var(--glow) 58%, transparent) 30%,
+    color-mix(in srgb, var(--glow) 18%, transparent) 65%,
+    transparent
+  );
 }
 
 @utility scrollbar-hidden {

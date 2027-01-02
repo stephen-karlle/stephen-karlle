@@ -19,7 +19,7 @@ export function ProjectGallery({ name, images }: ProjectGalleryProps) {
         <button
           type="button"
           aria-label={`Open ${name} picture ${selectedIndex + 1} of ${images.length}`}
-          className="panel outlined mb-4 aspect-video w-full cursor-zoom-in overflow-hidden p-2"
+          className="mb-4 aspect-video rounded-2xl bg-secondary w-full cursor-zoom-in overflow-hidden p-2"
           onClick={() => setIsLightboxOpen(true)}
         >
           <img src={images[selectedIndex]} alt="" className="h-full w-full rounded-[20px] object-cover" />

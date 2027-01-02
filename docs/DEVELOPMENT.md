@@ -11,22 +11,23 @@ bun dev
 
 ## The look
 
-The same style as [Krale Labs](https://kralelabs.com), in purple instead of silver. The purple is `#8b5cf6`, and every color is a token in `src/app/globals.css`. Keyframes are in `src/app/motion.css`. Everything stays still for people who turn motion off.
+Related to [Krale Labs](https://kralelabs.com), with its own layout, in purple instead of silver. Headings are set in Newsreader, a serif, and text in Funnel Sans. The purple is `#8b5cf6`, and every color is a token in `src/app/globals.css`. Keyframes are in `src/app/motion.css`. Everything stays still for people who turn motion off.
 
 ## Where things live
 
 ```
 src/
   app/                  pages, each renders one section
-  components/ui/        badge, heading, panel, button link and other small parts
+  components/ui/        heading, reveal, button link and other small parts
   features/
     layout/             header and footer
     home/               the order of the sections on the home page
-    hero/               the big K
-    about/              jobs and schools
-    skills/ testimonials/ contact/
+    hero/               the name, the rotating role and the compass
+    about/              the folder with jobs and schools
+    skills/             the globe
+    testimonials/ contact/
     projects/
-      showcase/         the Krale Labs cards and the project list on the home page
+      board/            the tilted project board on the home page
       details/          the page every project gets
       astral/           the full breakdown of Astral
       shared/           project data, logos and breakdown parts
@@ -39,9 +40,9 @@ Inside a feature: `components/`, `constants/`, `hooks/ui/`, `types/`, `utils/` a
 
 ## Add a project
 
-A Krale Labs product goes in `src/features/projects/showcase/constants/studio-products.ts`, with its pictures in `images/` beside it. For anything else:
+A Krale Labs product goes in `src/features/projects/board/constants/board-items.ts`, with its pictures in `images/` beside it. For anything else:
 
-1. Add it to `src/features/projects/shared/constants/projects.ts`. It gets a row in the project list and its own page.
+1. Add it to `src/features/projects/shared/constants/projects.ts`. It gets a tile on the project board and its own page.
 2. Add its logo in `src/features/projects/shared/components/logos/`.
 
 For a full breakdown like Astral:

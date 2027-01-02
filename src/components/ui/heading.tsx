@@ -10,7 +10,7 @@ export function Heading({ children, length, className }: { children: ReactNode; 
       kind="wipe"
       delay={80}
       length={length}
-      className={cn("text-lilac text-[clamp(32px,3.9vw,52px)] leading-[1.08] tracking-[-0.03em]", className)}
+      className={cn("text-lilac text-[clamp(40px,6vw,80px)] leading-[1.06] tracking-[-0.03em]", className)}
     >
       {children}
     </Reveal>

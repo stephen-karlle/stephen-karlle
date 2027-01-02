@@ -6,8 +6,8 @@
       "name": "krale",
       "dependencies": {
         "@babel/runtime": "^7.29.7",
-        "@fontsource-variable/funnel-display": "^5.2.0",
         "@fontsource-variable/funnel-sans": "^5.2.0",
+        "@fontsource-variable/newsreader": "^6.0.3",
         "@phosphor-icons/react": "^2.1.10",
         "@tanstack/react-query": "^5.100.14",
         "@untitled-ui/icons-react": "^0.1.4",
@@ -100,9 +100,9 @@
 
     "@eslint/plugin-kit": ["@eslint/plugin-kit@0.3.1", "", { "dependencies": { "@eslint/core": "^0.14.0", "levn": "^0.4.1" } }, "sha512-0J+zgWxHN+xXONWIyPWKFMgVuJoZuGiIFu8yxk7RJjxkzpGmyja5wRFqZIVtjDVOQpV+Rw0iOAjYPE2eQyjr0w=="],
 
-    "@fontsource-variable/funnel-display": ["@fontsource-variable/funnel-display@5.3.1", "", {}, "sha512-u5GTyNMjwzSlx4257sVfzeZY+nbiSJAYrGLtYVWJVaQMwwn3kQyF4HEPtXBlkMjyA1sNI41KI+csJDUfuRWWuA=="],
-
     "@fontsource-variable/funnel-sans": ["@fontsource-variable/funnel-sans@5.3.1", "", {}, "sha512-7LFRRfP7oJc16Z78xmHuDRD4Q3NmgZhKC+JfVnb/QvsGrWiqEjFsSQiqjTpBn/29BOyd0m1EzxZfKWkTRJ2wMQ=="],
+
+    "@fontsource-variable/newsreader": ["@fontsource-variable/newsreader@6.0.3", "", {}, "sha512-Fnlorab32O2xWW3mfOSOHkgKdWSNQiXZmtFu6gSnStET/n8AdLNe0VV7SJOj84xpqExI7WJj33VZlrgkv3IO9A=="],
 
     "@humanfs/core": ["@humanfs/core@0.19.1", "", {}, "sha512-5DyQ4+1JEUzejeK1JGICcideyfUbGixgS9jNgex5nqkW+cY7WZhxBigmieN5Qnw9ZosSNVC9KQKyb+GUaGyKUA=="],
 

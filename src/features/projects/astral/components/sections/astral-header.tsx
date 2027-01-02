@@ -5,7 +5,7 @@ import { FACTS } from "../../constants/overview";
 export function AstralHeader() {
   return (
     <header className="flex w-full flex-col gap-10">
-      <AllProjectsLink section="work" className="w-fit py-2 text-gray-400 hover:text-gray-200" />
+      <AllProjectsLink className="w-fit py-2 text-gray-400 hover:text-gray-200" />
 
       <div className="flex flex-col gap-3">
         <h1 className="text-lilac w-fit text-[clamp(40px,5vw,64px)] leading-[1.05] tracking-[-0.035em]">
