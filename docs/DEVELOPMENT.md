@@ -20,13 +20,13 @@ src/
   app/                  pages, each renders one section
   components/ui/        badge, heading, panel, button link and other small parts
   features/
-    layout/             header and footer
+    layout/             the bottom menu and the footer
     home/               the order of the sections on the home page
-    hero/               the big K
-    about/              jobs and schools
+    hero/               the tiles at the top of the home page
+    about/              the timeline of jobs and schools
     skills/ testimonials/ contact/
     projects/
-      showcase/         the Krale Labs cards and the project list on the home page
+      showcase/         the gallery of all projects on the home page
       details/          the page every project gets
       astral/           the full breakdown of Astral
       shared/           project data, logos and breakdown parts
@@ -39,9 +39,9 @@ Inside a feature: `components/`, `constants/`, `hooks/ui/`, `types/`, `utils/` a
 
 ## Add a project
 
-A Krale Labs product goes in `src/features/projects/showcase/constants/studio-products.ts`, with its pictures in `images/` beside it. For anything else:
+A Krale Labs product goes in `src/features/projects/showcase/constants/works.ts`, with its screen and icon in `images/` beside it. For anything else:
 
-1. Add it to `src/features/projects/shared/constants/projects.ts`. It gets a row in the project list and its own page.
+1. Add it to `src/features/projects/shared/constants/projects.ts`. It gets a place in the gallery and its own page.
 2. Add its logo in `src/features/projects/shared/components/logos/`.
 
 For a full breakdown like Astral:

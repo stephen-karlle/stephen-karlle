@@ -7,7 +7,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
   return (
     <div id="top" className="page-light overflow-x-clip">
       <SiteHeader />
-      <div className="mx-auto max-w-[1280px] px-5 pt-18">
+      <div className="mx-auto max-w-[1280px] px-5 pb-28">
         <main className="[&_section]:scroll-mt-4">{children}</main>
         <SiteFooter />
       </div>

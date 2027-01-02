@@ -113,6 +113,13 @@
       linear-gradient(140deg, #ddd6fe 0%, #6d62a3 16%, #3a3550 42%, #3a3550 66%, #a78bfa 100%) border-box;
   }
 
+  .light-corner {
+    background:
+      radial-gradient(75% 110% at 100% 100%, rgb(139 92 246 / 0.5), rgb(139 92 246 / 0.12) 55%, transparent) padding-box,
+      linear-gradient(165deg, #353049 0%, #221f31 44%, #191724 100%) padding-box,
+      linear-gradient(140deg, #ddd6fe 0%, #6d62a3 16%, #3a3550 42%, #3a3550 66%, #a78bfa 100%) border-box;
+  }
+
   .outlined {
     outline: 1px solid rgb(255 255 255 / 0.15);
     outline-offset: 8px;
@@ -127,13 +134,56 @@
   }
 
   .glass {
-    background: linear-gradient(180deg, rgb(68 61 108 / 0.5), rgb(23 18 33 / 0.66));
+    background: linear-gradient(180deg, rgb(58 51 92 / 0.86), rgb(27 22 40 / 0.9));
     box-shadow:
       inset 0 0 0 1px rgb(255 255 255 / 0.12),
       inset 0 1px 0 rgb(255 255 255 / 0.3),
       inset 0 -10px 20px rgb(255 255 255 / 0.03),
       0 18px 40px rgb(0 0 0 / 0.4);
     backdrop-filter: blur(22px) saturate(1.7);
+  }
+
+  .key {
+    border-radius: 14px;
+    background: linear-gradient(180deg, #3d3758, #262139);
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.2),
+      inset 0 0 0 1px rgb(255 255 255 / 0.07),
+      0 4px 0 #120f1b;
+  }
+
+  .key:hover {
+    translate: 0 3px;
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.2),
+      inset 0 0 0 1px rgb(255 255 255 / 0.07),
+      0 1px 0 #120f1b;
+  }
+
+  .key-lit {
+    background: linear-gradient(180deg, #ffffff, #c4b5fd);
+    box-shadow:
+      inset 0 1px 0 white,
+      0 4px 0 #6d5bb5,
+      0 10px 30px -6px rgb(167 139 250 / 0.5);
+    color: var(--color-night);
+    font-weight: 500;
+  }
+
+  .bar {
+    background: linear-gradient(90deg, #7c5cf0, #c4b5fd);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.45);
+  }
+
+  .bar-quiet {
+    background: repeating-linear-gradient(135deg, rgb(196 181 253 / 0.42) 0 2px, rgb(196 181 253 / 0.1) 2px 7px);
+    box-shadow: inset 0 0 0 1px rgb(196 181 253 / 0.45);
+  }
+
+  .bleed {
+    margin-inline: calc(50% - 50vw);
+    padding-inline: max(20px, calc(50vw - 620px));
+    scroll-padding-inline: max(20px, calc(50vw - 620px));
   }
 
   .badge {
@@ -169,10 +219,6 @@
   color: transparent;
   padding-right: 0.05em;
   padding-bottom: 0.1em;
-}
-
-@utility light-below {
-  background-image: radial-gradient(90% 90% at 50% 112%, rgb(167 139 250 / 0.36), rgb(167 139 250 / 0.09) 62%, transparent);
 }
 
 @utility scrollbar-hidden {

@@ -6,7 +6,7 @@ import { useSeen } from "@/hooks/useSeen";
 
 type Tag = "div" | "li" | "p" | "h2" | "section" | "span";
 
-type Motion = { kind?: "rise" | "settle" | "pop" | "climb" | "wipe"; delay?: number; length?: number };
+type Motion = { kind?: "rise" | "settle" | "wipe"; delay?: number; length?: number };
 
 export function Reveal<As extends Tag = "div">({ as, kind = "rise", delay, length, style, ...props }: { as?: As } & Motion & ComponentProps<As>) {
   const ref = useRef<HTMLElement>(null);
