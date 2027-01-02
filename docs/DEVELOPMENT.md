@@ -9,39 +9,30 @@ bun dev
 
 `bun run typecheck` and `bun run lint` check the code.
 
-## The look
-
-The same style as [Krale Labs](https://kralelabs.com), in purple instead of silver. The purple is `#8b5cf6`, and every color is a token in `src/app/globals.css`. Keyframes are in `src/app/motion.css`. Everything stays still for people who turn motion off.
-
 ## Where things live
+
+The code follows the same style guide as the Astral frontend.
 
 ```
 src/
   app/                  pages, each renders one section
-  components/ui/        badge, heading, panel, button link and other small parts
+  components/
+    ui/ animations/ effects/ icons/
   features/
-    layout/             header and footer
-    home/               the order of the sections on the home page
-    hero/               the big K
-    about/              jobs and schools
-    skills/ testimonials/ contact/
+    layout/ home/ hero/ skills/ about/ testimonials/ contact/
     projects/
-      showcase/         the Krale Labs cards and the project list on the home page
+      board/            the floating board on the home page
       details/          the page every project gets
       astral/           the full breakdown of Astral
       shared/           project data, logos and breakdown parts
   hooks/ lib/ providers/ stores/
 ```
 
-Name, place, email and links are in `src/lib/site.ts`.
-
 Inside a feature: `components/`, `constants/`, `hooks/ui/`, `types/`, `utils/` and an `index.ts`. Other features import only from that `index.ts`.
 
 ## Add a project
 
-A Krale Labs product goes in `src/features/projects/showcase/constants/studio-products.ts`, with its pictures in `images/` beside it. For anything else:
-
-1. Add it to `src/features/projects/shared/constants/projects.ts`. It gets a row in the project list and its own page.
+1. Add it to `src/features/projects/shared/constants/projects.ts`. It gets a tile on the board and its own page.
 2. Add its logo in `src/features/projects/shared/components/logos/`.
 
 For a full breakdown like Astral:

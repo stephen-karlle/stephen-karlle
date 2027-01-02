@@ -15,7 +15,7 @@ export function BreakdownStory({ title, paragraphs, children }: BreakdownStoryPr
     <BlurFade inView className="w-full">
       <article className="flex w-full flex-col gap-6">
         <div className="flex flex-col gap-3">
-          <h3 className="text-[22px] tracking-[-0.02em] text-gray-100">{title}</h3>
+          <h3 className="text-lg font-semibold tracking-tight text-gray-100">{title}</h3>
           {paragraphs.map((paragraph) => (
             <BreakdownText key={paragraph}>{paragraph}</BreakdownText>
           ))}

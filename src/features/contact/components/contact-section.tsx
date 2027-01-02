@@ -1,46 +1,64 @@
-import { ChatCircleIcon } from "@phosphor-icons/react/ssr";
+"use client";
 
-import { Badge } from "@/components/ui/badge";
-import { ButtonLink } from "@/components/ui/button-link";
-import { Glow } from "@/components/ui/glow";
-import { Heading } from "@/components/ui/heading";
-import { Panel } from "@/components/ui/panel";
-import { Reveal } from "@/components/ui/reveal";
-import { GhostMark } from "@/features/hero";
-import { CV_URL, LINKEDIN_URL, SITE } from "@/lib/site";
+import { BlurFade } from "@/components/animations/blur-fade";
+import { Glows } from "@/components/effects/glows";
+import { LightFlare } from "@/components/effects/light-flare";
+import { Meteors } from "@/components/effects/meteor";
+import { Particles } from "@/components/effects/particles";
+import { Vignette } from "@/components/effects/vignette";
+import { ArrowIcon } from "@/components/icons";
+import { Button } from "@/components/ui/button";
 
-import { CopyEmailButton } from "./shared/copy-email-button";
+const LINKEDIN_URL = process.env.NEXT_PUBLIC_LINKEDIN || "";
+const GLOWS = ["glow absolute bottom-28 w-84 h-34 opacity-25 [--glow:var(--color-light)]"];
 
 export function ContactSection() {
   return (
-    <section id="contact" className="relative pt-44 pb-28">
-      <Glow className="-top-5 h-[1100px]" />
-      <Panel className="relative overflow-hidden">
-        <div className="relative min-h-[500px] bg-[radial-gradient(60%_90%_at_74%_110%,rgb(139_92_246/0.42),rgb(139_92_246/0.1)_65%,transparent)] px-6 pt-11 pb-18 nav:px-16 nav:py-18">
-          <GhostMark className="-right-[90px] -bottom-[30px] w-[420px] max-w-none nav:-right-[60px] nav:-bottom-[60px] nav:w-[640px]" />
-          <div className="relative max-w-[580px]">
-            <Badge icon={<ChatCircleIcon color="#7db6ff" />}>Contact</Badge>
-            <Heading className="mt-6 text-[clamp(38px,5vw,68px)] leading-[1.04]">Ready to work together?</Heading>
-            <Reveal as="p" kind="settle" className="mt-5 max-w-[460px] text-[18px] text-soft">
-              I&apos;m open to full-time roles and freelance projects. Tell me what you are making.
-            </Reveal>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <ButtonLink href={`mailto:${SITE.email}`}>Email me</ButtonLink>
-              <ButtonLink href={LINKEDIN_URL} target="_blank" rel="noopener" variant="glass">
-                LinkedIn
-              </ButtonLink>
-              {CV_URL && (
-                <ButtonLink href={CV_URL} target="_blank" rel="noopener" variant="glass">
-                  See my CV
-                </ButtonLink>
-              )}
-            </div>
-            <div className="mt-5">
-              <CopyEmailButton email={SITE.email} />
-            </div>
+    <section
+      id="contact"
+      className="w-[calc(100%+2rem)] flex flex-col items-center justify-center pt-16 pb-20 md:pb-40 overflow-clip px-4 relative"
+    >
+      <Meteors number={20} angle={90} />
+      <Particles className="w-full h-full absolute opacity-30" size={0.5} />
+      <Vignette top left right size="32" color=" from-primary to-transparent" className="z-40" />
+      <Glows glows={GLOWS} />
+
+      <div className="w-full flex flex-col items-center justify-center z-40">
+        <LightFlare />
+        <BlurFade delay={0} inView className="relative z-20">
+          <div className="flex flex-row items-center justify-center mb-4">
+            <ArrowIcon className="w-4 h-4 stroke-2 stroke-yellow-500 -rotate-45" />
+            <p className="text-gray-200 text-sm font-medium ml-2">Connect</p>
           </div>
-        </div>
-      </Panel>
+        </BlurFade>
+
+        <BlurFade delay={0.1} inView className="relative z-20">
+          <h2 className="text-5xl sm:text-6xl bg-clip-text text-transparent bg-gradient-to-b from-gray-100 to-gray-300 font-semibold text-center leading-tight z-10 tracking-tight">
+            Ready to work together?
+          </h2>
+        </BlurFade>
+
+        <BlurFade delay={0.2} inView className="relative z-20">
+          <p className="text-gray-400 text-sm md:text-base z-10 mt-4 mb-8 md:leading-7 text-center max-w-lg">
+            I&apos;m open to full-time roles and freelance projects. If you&apos;re looking for someone to bring
+            clarity, creativity, and clean code to your team — let&apos;s connect.
+          </p>
+        </BlurFade>
+
+        <BlurFade delay={0.3} inView className="relative z-20">
+          <div className="flex flex-col items-center justify-center gap-4">
+            <p className="text-gray-500 text-xs sm:text-sm text-center">Let&apos;s build something great.</p>
+            <Button
+              beam
+              onClick={() => window.open(LINKEDIN_URL, "_blank")}
+              className="flex flex-row flex-shrink-0 items-center gap-2"
+            >
+              Get in touch
+              <ArrowIcon className="w-4 h-4 stroke-2 stroke-white" />
+            </Button>
+          </div>
+        </BlurFade>
+      </div>
     </section>
   );
 }

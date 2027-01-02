@@ -1,16 +1,25 @@
-import type { ReactNode } from "react";
+"use client";
+
+import { useRef, type ReactNode } from "react";
 
 import { SiteFooter } from "./site-footer";
-import { SiteHeader } from "./site-header";
+import { SiteNavbar } from "./site-navbar";
 
-export function SiteShell({ children }: { children: ReactNode }) {
+type SiteShellProps = {
+  children: ReactNode;
+};
+
+export function SiteShell({ children }: SiteShellProps) {
+  const scrollRef = useRef<HTMLElement>(null);
+
   return (
-    <div id="top" className="page-light overflow-x-clip">
-      <SiteHeader />
-      <div className="mx-auto max-w-[1280px] px-5 pt-18">
-        <main className="[&_section]:scroll-mt-4">{children}</main>
-        <SiteFooter />
-      </div>
-    </div>
+    <main
+      ref={scrollRef}
+      className="bg-primary antialiased relative h-screen w-screen flex flex-col items-center font-display overflow-y-scroll overflow-x-hidden p-4"
+    >
+      <SiteNavbar scrollRef={scrollRef} />
+      {children}
+      <SiteFooter scrollRef={scrollRef} />
+    </main>
   );
 }

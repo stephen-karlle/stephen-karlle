@@ -1,36 +1,54 @@
-import type { ReactNode } from "react";
-import type { Metadata, Viewport } from "next";
+import { Instrument_Sans } from "next/font/google";
+import { ReactNode } from "react";
+import { Metadata } from "next";
 
 import { QueryProvider } from "@/providers/query-provider";
-import { SITE } from "@/lib/site";
 
 import "./globals.css";
 
-const OG_IMAGE = { url: "/og.png", width: 1200, height: 630, alt: SITE.title };
-
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE.url),
-  title: SITE.title,
-  description: SITE.description,
-  authors: [{ name: SITE.name }],
+  title: "Stephen Karlle — Full-Stack Developer",
+  description:
+    "Full-Stack Developer and UI/UX Designer based in San Fernando, Pampanga. Specializing in Next.js, React, and TypeScript.",
+  keywords: ["Stephen Karlle", "Full-Stack Developer", "React", "Next.js", "TypeScript", "Philippines"],
+  authors: [{ name: "Stephen Karlle" }],
   openGraph: {
-    title: SITE.title,
-    description: SITE.description,
-    url: SITE.url,
-    siteName: SITE.name,
+    title: "Stephen Karlle — Full-Stack Developer",
+    description: "Full-Stack Developer and UI/UX Designer based in San Fernando, Pampanga.",
+    url: "https://karlle.vercel.app",
+    siteName: "Stephen Karlle",
     locale: "en_US",
     type: "website",
-    images: [OG_IMAGE],
+    images: [
+      {
+        url: "https://karlle.vercel.app/og.png",
+        width: 1200,
+        height: 630,
+        alt: "Stephen Karlle — Full-Stack Developer",
+      },
+    ],
   },
-  twitter: { card: "summary_large_image", title: SITE.title, description: SITE.description, images: [OG_IMAGE] },
+  twitter: {
+    card: "summary_large_image",
+    title: "Stephen Karlle — Full-Stack Developer",
+    description: "Full-Stack Developer and UI/UX Designer based in San Fernando, Pampanga.",
+    images: ["https://karlle.vercel.app/og.png"],
+  },
 };
 
-export const viewport: Viewport = { themeColor: "#221d36", colorScheme: "dark" };
+const instrumentSans = Instrument_Sans({
+  subsets: ["latin"],
+  variable: "--font-instrument-sans",
+});
 
-export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: ReactNode;
+}>) {
   return (
-    <html lang="en" data-scroll-behavior="smooth">
-      <body>
+    <html lang="en" className={instrumentSans.variable + " overflow-hidden"}>
+      <body className="antialiased">
         <QueryProvider>{children}</QueryProvider>
       </body>
     </html>

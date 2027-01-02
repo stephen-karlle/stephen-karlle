@@ -44,7 +44,7 @@ export function BreakdownFigure({
           className={cn("h-auto w-full", isScrollable && "min-w-[56rem]")}
         />
       </div>
-      <figcaption className="text-[14px] leading-5 text-gray-400">{caption}</figcaption>
+      <figcaption className="text-xs leading-5 text-gray-400">{caption}</figcaption>
     </figure>
   );
 }

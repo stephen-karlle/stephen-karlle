@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" fill="#008daa"/><svg x="0" y="0" width="120" height="120" viewBox="4 4 56 56">
-  <defs>
-    <linearGradient id="flux-tile" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0099b8"/><stop offset="1" stop-color="#00839f"/></linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="16" fill="url(#flux-tile)"/>
-  <path d="M29 94V34A28 28 0 0 1 57 6h23v24H62a8 8 0 0 0-8 8v56zM60 42h15l20 17-20 17H60zM6 42h17v34H6z" transform="translate(11.5 11.5) scale(.41)" fill="#fff"/>
-</svg></svg>

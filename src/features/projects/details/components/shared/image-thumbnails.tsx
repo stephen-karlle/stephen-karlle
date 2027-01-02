@@ -23,11 +23,9 @@ export function ImageThumbnails({
         <button
           key={image}
           type="button"
-          aria-label={`Picture ${index + 1}`}
-          aria-pressed={index === selectedIndex}
           onClick={() => onSelect(index)}
           className={cn(
-            "w-20 h-12 rounded-lg overflow-hidden border flex-shrink-0 transition-all",
+            "w-16 h-10 rounded-md overflow-hidden border flex-shrink-0 transition-all",
             index === selectedIndex ? selectedClassName : restingClassName,
           )}
         >
