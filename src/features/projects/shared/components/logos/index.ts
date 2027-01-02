@@ -6,12 +6,14 @@ import { AstralLogo } from "./astral-logo";
 import { CerTrackLogo } from "./cer-track-logo";
 import { CloudSmilesLogo } from "./cloud-smiles-logo";
 import { DocuTraceLogo } from "./docu-trace-logo";
+import { KraleLabsLogo } from "./krale-labs-logo";
 import { PampangaTouristaLogo } from "./pampanga-tourista-logo";
 import { SkillSwapLogo } from "./skill-swap-logo";
 import { SwayedLogo } from "./swayed-logo";
 
 export const PROJECT_LOGOS: Record<string, ComponentType<LogoProps>> = {
   "astral-payroll": AstralLogo,
+  "krale-labs": KraleLabsLogo,
   swayed: SwayedLogo,
   cloudsmiles: CloudSmilesLogo,
   skillswap: SkillSwapLogo,
