@@ -1,63 +1,39 @@
-"use client";
+import { BriefcaseIcon } from "@phosphor-icons/react/ssr";
 
-import { motion } from "motion/react";
+import { Badge } from "@/components/ui/badge";
+import { Reveal } from "@/components/ui/reveal";
 
-import { BeamBorder } from "@/components/animations/beam-border";
-import { BlurFade } from "@/components/animations/blur-fade";
-import { UserIcon } from "@/components/icons";
+import { JOBS, SCHOOLS } from "../constants/experience";
 
-import { AboutPanels } from "./about-panels";
-import { AboutTabs } from "./about-tabs";
-import { PanelGlow } from "./shared/panel-glow";
+import { TimelineEntry } from "./shared/timeline-entry";
 
 export function AboutSection() {
   return (
-    <section
-      id="about"
-      className="w-full flex flex-col justify-center items-center z-10 max-w-4xl relative px-4 sm:px-6"
-    >
-      <div className="w-full flex flex-col items-center md:items-start justify-center mb-12">
-        <BlurFade delay={0} inView>
-          <div className="flex flex-row items-center justify-center md:justify-start mb-4 mt-24">
-            <UserIcon className="w-4 h-4 stroke-2 stroke-green-500" />
-            <p className="text-gray-200 text-sm font-medium ml-2">Background</p>
-          </div>
-        </BlurFade>
-
-        <BlurFade delay={0.1} inView>
-          <h2 className="text-4xl sm:text-5xl bg-clip-text text-transparent bg-gradient-to-b from-gray-100 to-gray-300 font-semibold text-center md:text-start leading-tight tracking-tight">
-            Behind the Code
-          </h2>
-        </BlurFade>
-
-        <BlurFade delay={0.15} inView>
-          <p className="text-gray-400 text-center md:text-start text-sm md:text-base mt-2 md:leading-7">
-            A closer look into the process, passion, <br />
-            and purpose that shape every line of code.
-          </p>
-        </BlurFade>
-      </div>
-
-      <BlurFade delay={0.2} inView className="w-full relative">
-        <motion.div
-          className="glow absolute -inset-32 [--glow:color-mix(in_srgb,var(--color-light-deep)_50%,transparent)] pointer-events-none"
-          animate={{ opacity: [0.7, 1, 0.7] }}
-          transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-        />
-        <section className="min-h-[40rem] max-h-[40rem] md:min-h-[50rem] md:max-h-[50rem] h-full flex items-center justify-center w-full rounded-3xl p-2 relative bg-primary">
-          <BeamBorder size={200} />
-          <div className="hidden md:flex flex-col w-4 h-full items-end justify-center absolute left-4 z-20">
-            {[1, 2, 3, 4].map((_, index) => (
-              <span key={index} className="w-2 h-px bg-gray-500 rounded-full mb-2" />
-            ))}
-          </div>
-          <div className="border-1 border-gray-900 w-full h-full rounded-2xl relative overflow-hidden bg-secondary flex flex-col items-center justify-center">
-            <AboutTabs />
-            <AboutPanels />
-          </div>
-          <PanelGlow />
-        </section>
-      </BlurFade>
+    <section id="experience" className="relative pt-44">
+      <Badge icon={<BriefcaseIcon color="#ff8aa6" />}>Experience</Badge>
+      <Reveal
+        as="h2"
+        kind="wipe"
+        length={2600}
+        className="mt-6 max-w-[1040px] text-[clamp(28px,3.5vw,46px)] leading-[1.18] tracking-[-0.03em] text-pretty!"
+      >
+        <span className="text-lilac">I am a developer who designs, based in San Fernando, Pampanga.</span>{" "}
+        <span className="text-quiet">
+          I build interfaces at Radix, and make my own products at Krale Labs. Before that I worked on an AI platform,
+          internal tools and mobile screens.
+        </span>
+      </Reveal>
+      <ul className="mt-16 border-t border-line">
+        {JOBS.map((job, index) => (
+          <TimelineEntry key={job.organization.name} entry={job} note={job.note} delay={index * 60} />
+        ))}
+      </ul>
+      <h3 className="mt-16 mb-5 text-[24px] tracking-[-0.02em]">Education</h3>
+      <ul className="border-t border-line">
+        {SCHOOLS.map((school, index) => (
+          <TimelineEntry key={school.organization.name} entry={school} delay={index * 60} />
+        ))}
+      </ul>
     </section>
   );
 }

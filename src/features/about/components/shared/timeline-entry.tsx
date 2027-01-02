@@ -1,72 +1,53 @@
-import { useState } from "react";
-import Link from "next/link";
-import Image from "next/image";
+import { ArrowUpRightIcon, PlusIcon } from "@phosphor-icons/react/ssr";
 
-import type { TimelineItem } from "../../types/about.types";
+import { Reveal } from "@/components/ui/reveal";
 
-const PREVIEW_COUNT = 3;
+import type { Job, School } from "../../types/about.types";
 
-type TimelineEntryProps = {
-  item: TimelineItem;
-};
+type TimelineEntryProps = { entry: Job | School; note?: string; delay: number };
 
-export function TimelineEntry({ item }: TimelineEntryProps) {
-  const { date, organization, location, responsibilities } = item;
-  const [expanded, setExpanded] = useState(false);
-
-  const visible = expanded ? responsibilities : responsibilities.slice(0, PREVIEW_COUNT);
-  const hasMore = responsibilities.length > PREVIEW_COUNT;
+export function TimelineEntry({ entry, note, delay }: TimelineEntryProps) {
+  const { date, title, organization, location, responsibilities } = entry;
 
   return (
-    <div className="flex flex-col md:flex-row items-start justify-center gap-2 md:gap-12 flex-shrink-0">
-      <label className="text-gray-500 text-sm font-medium uppercase w-60 tracking-wide my-2">
-        {date.start} - {date.end}
-      </label>
-
-      <div className="w-full flex flex-col items-start justify-start gap-4">
-        <div className="flex flex-col items-start gap-0.5">
-          <div className="flex items-center gap-1.5">
-            {organization.logo && (
-              <Image
-                src={organization.logo}
-                alt={organization.name}
-                className="w-4 h-4 rounded-full flex-shrink-0"
-                width={16}
-                height={16}
-              />
-            )}
-            <Link
-              href={organization.url || ""}
+    <Reveal as="li" delay={delay} className="border-b border-line">
+      <details className="group">
+        <summary className="grid cursor-pointer list-none gap-x-8 gap-y-1 py-6 pr-10 transition-colors nav:grid-cols-[190px_minmax(0,5fr)_minmax(0,6fr)] nav:items-baseline relative [&::-webkit-details-marker]:hidden">
+          <span className="text-[15px] text-quiet">
+            {date.start} to {date.end === "Present" ? "now" : date.end}
+          </span>
+          <span>
+            <span className="block font-display text-[20px] leading-snug font-medium tracking-[-0.02em]">{organization.name}</span>
+            <span className="block text-[15px] text-body">{title}</span>
+          </span>
+          {note && <span className="text-body text-pretty max-nav:mt-2">{note}</span>}
+          <PlusIcon
+            weight="bold"
+            className="absolute top-7 right-1 size-4 text-quiet transition duration-300 group-open:rotate-45 group-hover:text-ink"
+          />
+        </summary>
+        <div className="pb-8 nav:pl-[222px]">
+          <p className="flex flex-wrap items-center gap-x-5 text-[15px] text-quiet">
+            {location}
+            <a
+              href={organization.url}
               target="_blank"
-              className="text-gray-500 text-base font-medium hover:underline underline-offset-2"
+              rel="noopener"
+              className="flex min-h-11 items-center gap-1.5 font-medium text-soft hover:text-white"
             >
-              {organization.name}
-            </Link>
-          </div>
-
-          <p className="text-gray-500 text-base font-medium pl-[22px]">{location}</p>
+              Visit site
+              <ArrowUpRightIcon weight="bold" />
+            </a>
+          </p>
+          <ul className="mt-2 grid gap-x-10 gap-y-3 text-[15px] text-body nav:grid-cols-2">
+            {responsibilities.map((responsibility) => (
+              <li key={responsibility} className="relative pl-4 before:absolute before:top-[9px] before:left-0 before:size-1 before:rounded-full before:bg-brand-400">
+                {responsibility}
+              </li>
+            ))}
+          </ul>
         </div>
-
-        <ul className="list-none pl-0 space-y-1">
-          {visible.map((responsibility, index) => (
-            <li key={index} className="text-gray-500 text-sm md:text-base flex gap-2">
-              <span className="shrink-0 text-gray-700 font-mono text-xs pt-[3px] w-4 text-right">
-                {String(index + 1).padStart(2, "0")}
-              </span>
-              <span>{responsibility}</span>
-            </li>
-          ))}
-        </ul>
-
-        {hasMore && (
-          <button
-            onClick={() => setExpanded(!expanded)}
-            className="text-gray-400 text-sm font-medium hover:underline underline-offset-2 -mt-2"
-          >
-            {expanded ? "See less" : `See ${responsibilities.length - PREVIEW_COUNT} more`}
-          </button>
-        )}
-      </div>
-    </div>
+      </details>
+    </Reveal>
   );
 }

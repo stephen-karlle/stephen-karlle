@@ -13,10 +13,10 @@ import { AstralStack } from "./sections/astral-stack";
 
 export function AstralSection() {
   return (
-    <article className="flex flex-col items-center justify-center w-full z-10">
+    <article className="relative flex w-full flex-col items-center">
       <ProjectBackdrop />
 
-      <div className="relative w-full flex flex-col justify-center items-start pt-20 pb-32 max-w-5xl gap-16 sm:px-6">
+      <div className="relative w-full flex flex-col justify-center items-start pt-24 pb-32 max-w-5xl gap-16">
         <AstralHeader />
         <AstralProblem />
         <AstralIdea />

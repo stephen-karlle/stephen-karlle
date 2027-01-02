@@ -1,6 +1,6 @@
 export const FACTS = [
   { label: "Role", value: "Design and full-stack" },
-  { label: "Type", value: "Personal project" },
+  { label: "Type", value: "Krale Labs product" },
   { label: "Year", value: "2026" },
   { label: "Code", value: "Private" },
 ];

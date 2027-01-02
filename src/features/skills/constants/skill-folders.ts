@@ -151,47 +151,42 @@ export const SKILL_FOLDERS: SkillFolder[] = [
   {
     id: "frontend",
     title: "Frontend",
-    description:
-      "Product interfaces engineered to feel immediate, expressive, and deliberate — from responsive web apps to native experiences.",
+    description: "What people see and touch, on the web and on phones.",
     icon: Code01,
     skills: frontendSkills,
   },
   {
     id: "backend",
     title: "Backend",
-    description:
-      "APIs, workers, real-time systems, and application logic designed around reliability instead of just making requests work.",
+    description: "APIs, live updates and the jobs that run in the background.",
     icon: Server01,
     skills: backendSkills,
   },
   {
     id: "data",
     title: "Data",
-    description:
-      "Relational, document, cache, vector, and object storage combined around the actual shape of the product.",
+    description: "Where the information lives, and how it comes back fast.",
     icon: Database01,
     skills: dataSkills,
   },
   {
     id: "cloud",
     title: "Cloud",
-    description: "From Azure and Azure DevOps to AWS, containers, edge delivery, and self-hosted infrastructure.",
+    description: "Getting it online and keeping it there.",
     icon: Cloud01,
     skills: cloudSkills,
   },
   {
     id: "ai",
     title: "AI & Automation",
-    description:
-      "AI isn't a separate feature layer — I build it into products, workflows, media pipelines, and automation systems.",
+    description: "Chatbots, media tools and workflows that do the dull parts.",
     icon: Stars02,
     skills: aiSkills,
   },
   {
     id: "engineering",
     title: "Engineering",
-    description:
-      "The connective tissue: repositories, package systems, reusable architecture, integrations, and design systems.",
+    description: "The tools and habits that hold a project together.",
     icon: GitBranch01,
     skills: engineeringSkills,
   },
