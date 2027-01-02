@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://karlle.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://kralelabs.com">Krale Labs</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/stephen-karlle">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:karlledstephen@gmail.com">Email</a>
 </p>
