@@ -127,13 +127,13 @@ export const ABOUT_PANELS: AboutPanelContent[] = [
       {
         date: {
           start: "Jan 2024",
-          end: "Jan 2025",
+          end: "Present",
         },
         title: "Full Stack Developer",
         organization: {
           name: "Krale Labs",
           logo: null,
-          url: null,
+          url: "https://kralelabs.com",
         },
         location: "Pampanga, Philippines · Freelance",
         responsibilities: [
