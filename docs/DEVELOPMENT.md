@@ -19,7 +19,7 @@ src/
   components/
     ui/ animations/ effects/ icons/
   features/
-    layout/ home/ hero/ skills/ about/ testimonials/ contact/
+    layout/ home/ hero/ about/ testimonials/ contact/
     projects/
       board/            the floating board on the home page
       details/          the page every project gets
