@@ -27,7 +27,7 @@ export function HeroSection() {
           className="absolute inset-0 z-0 pointer-events-none"
           quantity={40}
           size={0.4}
-          color="#4a7dff"
+          color="#8b5cf6"
           staticity={80}
           ease={80}
         />

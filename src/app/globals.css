@@ -5,17 +5,17 @@
   --font-mono: 'JetBrains Mono', monospace;
   --color-primary: #030712 ; 
   --color-secondary: #050a17;
-  --color-brand-50: #f0f6ff;
-  --color-brand-100: #dfe9ff;
-  --color-brand-200: #c2d8ff;
-  --color-brand-300: #97bcff;
-  --color-brand-400: #669aff;
-  --color-brand-500: #4a7dff;
-  --color-brand-600: #2d5bf5;
-  --color-brand-700: #2143d6;
-  --color-brand-800: #1b35a3;
-  --color-brand-900: #17296f;
-  --color-brand-950: #0d1740;
+  --color-brand-50: #f5f3ff;
+  --color-brand-100: #ede9fe;
+  --color-brand-200: #ddd6fe;
+  --color-brand-300: #c4b5fd;
+  --color-brand-400: #a78bfa;
+  --color-brand-500: #8b5cf6;
+  --color-brand-600: #7c3aed;
+  --color-brand-700: #6d28d9;
+  --color-brand-800: #5b21b6;
+  --color-brand-900: #4c1d95;
+  --color-brand-950: #2e1065;
   --color-light: var(--color-brand-500);
   --color-light-deep: var(--color-brand-700);
 }
