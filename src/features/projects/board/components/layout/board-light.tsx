@@ -39,10 +39,10 @@ export function BoardLight({ hasEntered }: BoardLightProps) {
           }}
         >
           <div
-            className="absolute left-[360px] top-[368px] h-[864px] w-[1280px] bg-[color-mix(in_srgb,var(--light)_60%,var(--color-page))]"
+            className="absolute left-[360px] top-[368px] h-[864px] w-[1280px] bg-[color-mix(in_srgb,var(--light)_24%,var(--color-page))]"
             style={{
               boxShadow:
-                "0 0 26px 2px rgb(237 233 254 / 0.2), 0 0 90px 10px color-mix(in srgb, var(--light) 32%, transparent), 0 0 200px 60px color-mix(in srgb, var(--light) 13%, transparent)",
+                "0 0 26px 2px rgb(237 233 254 / 0.16), 0 0 90px 10px color-mix(in srgb, var(--light) 20%, transparent), 0 0 200px 60px color-mix(in srgb, var(--light) 9%, transparent)",
             }}
           />
         </div>
@@ -50,11 +50,11 @@ export function BoardLight({ hasEntered }: BoardLightProps) {
         <svg width="1" height="1" className="absolute left-0 top-0 overflow-visible">
           <defs>
             <linearGradient id="board-wall" x1="0" y1="1" x2="0" y2="0">
-              <stop offset="0" stopColor="var(--color-brand-300)" />
-              <stop offset="0.28" stopColor="var(--color-brand-500)" />
-              <stop offset="0.52" stopColor="var(--color-brand-700)" />
-              <stop offset="0.78" stopColor="var(--color-brand-900)" />
-              <stop offset="1" stopColor="var(--color-brand-950)" />
+              <stop offset="0" stopColor="#f3efff" />
+              <stop offset="0.28" stopColor="#a294d6" />
+              <stop offset="0.52" stopColor="#5d5290" />
+              <stop offset="0.78" stopColor="#332c50" />
+              <stop offset="1" stopColor="#221f31" />
             </linearGradient>
             <linearGradient id="board-core" x1="0" x2="1">
               <stop offset="0" stopColor="var(--color-brand-400)" stopOpacity="0" />

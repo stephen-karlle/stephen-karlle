@@ -8,9 +8,13 @@ export function useTabKeys<T extends HTMLElement>(
   const listRef = useRef<T>(null);
 
   const handleKeyDown = (event: KeyboardEvent<T>) => {
+    const next = (selectedIndex + 1) % count;
+    const previous = (selectedIndex - 1 + count) % count;
     const targets: Record<string, number> = {
-      ArrowRight: (selectedIndex + 1) % count,
-      ArrowLeft: (selectedIndex - 1 + count) % count,
+      ArrowRight: next,
+      ArrowDown: next,
+      ArrowLeft: previous,
+      ArrowUp: previous,
       Home: 0,
       End: count - 1,
     };

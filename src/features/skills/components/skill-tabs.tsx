@@ -19,7 +19,7 @@ export function SkillTabs({ selectedIndex, onSelect }: SkillTabsProps) {
       role="tablist"
       aria-label="Skill groups"
       onKeyDown={handleKeyDown}
-      className="relative z-10 grid grid-cols-3 gap-x-2 sm:flex sm:gap-x-4"
+      className="grid grid-cols-2 gap-x-4 border-line nav:grid-cols-1 nav:border-l"
     >
       {SKILL_FOLDERS.map(({ id, title }, index) => {
         const isSelected = index === selectedIndex;
@@ -34,14 +34,14 @@ export function SkillTabs({ selectedIndex, onSelect }: SkillTabsProps) {
             tabIndex={isSelected ? 0 : -1}
             onClick={() => onSelect(index)}
             className={cn(
-              "relative flex h-11 cursor-pointer items-center justify-center rounded-lg px-1 text-[13px] sm:px-3 font-medium outline-none transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-gray-200 sm:text-[16px]",
-              isSelected ? "text-gray-200" : "text-gray-400 hover:text-gray-200",
+              "relative flex h-12 items-center px-3 font-display text-[19px] tracking-[-0.015em] transition-colors duration-200 nav:h-14 nav:px-6 nav:text-[28px]",
+              isSelected ? "text-ink" : "text-gray-500 hover:text-gray-200",
             )}
           >
             {isSelected && (
               <motion.span
                 layoutId="skill-tab-background"
-                className="absolute inset-x-3 bottom-0 h-px bg-brand-400"
+                className="absolute inset-y-2 -left-px w-0.5 rounded-full bg-linear-to-b from-white to-brand-400"
                 transition={{ type: "spring", stiffness: 380, damping: 32 }}
               />
             )}

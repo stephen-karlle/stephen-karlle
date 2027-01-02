@@ -15,11 +15,11 @@ export function SkillPlanet() {
         <defs>
           <radialGradient id="planet-body" cx="0.5" cy="0.41" r="0.6">
             <stop offset="0.5" stopColor="var(--color-page)" />
-            <stop offset="0.66" stopColor="var(--color-brand-950)" />
-            <stop offset="0.77" stopColor="var(--color-brand-900)" />
-            <stop offset="0.87" stopColor="var(--color-brand-700)" />
-            <stop offset="0.94" stopColor="var(--color-brand-500)" />
-            <stop offset="1" stopColor="var(--color-brand-300)" />
+            <stop offset="0.64" stopColor="#1f1b2e" />
+            <stop offset="0.77" stopColor="#35304f" />
+            <stop offset="0.87" stopColor="#5f5496" />
+            <stop offset="0.94" stopColor="#a091dc" />
+            <stop offset="1" stopColor="#ece6ff" />
           </radialGradient>
           <radialGradient
             id="planet-core"

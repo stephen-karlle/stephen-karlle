@@ -17,7 +17,7 @@ export function TestimonialCard({ testimonial }: TestimonialCardProps) {
       rel="noopener noreferrer"
       title={relationship}
       tabIndex={-1}
-      className="flex w-72 flex-col justify-between gap-5 rounded-2xl border border-white/10 bg-linear-to-b from-brand-300/10 to-brand-300/3 p-6 transition-colors duration-300 hover:border-brand-400/40 sm:w-[27rem]"
+      className="flex w-72 flex-col justify-between gap-5 panel outlined p-7 sm:w-[27rem]"
     >
       <div className="flex items-center gap-3">
         <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand-500/15 text-xs font-medium text-brand-200 ring-1 ring-brand-400/25">

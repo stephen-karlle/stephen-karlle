@@ -31,7 +31,7 @@ export function SkillGlobe({ selectedIndex, isRunning }: SkillGlobeProps) {
       ref={globeRef}
       {...pointerHandlers}
       className={cn(
-        "relative size-[22.5rem] shrink-0 cursor-grab touch-pan-y select-none rounded-full active:cursor-grabbing sm:-mt-10 sm:size-[44rem]",
+        "relative size-[20rem] shrink-0 cursor-grab touch-pan-y select-none rounded-full active:cursor-grabbing sm:size-[35rem] nav:size-[clamp(22rem,43vw,35rem)]",
         !isRunning && "[&_*]:[animation-play-state:paused]",
       )}
     >

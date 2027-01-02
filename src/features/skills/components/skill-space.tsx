@@ -1,8 +1,9 @@
 "use client";
 
-import { useCallback, useRef, useState } from "react";
+import { type ReactNode, useCallback, useRef, useState } from "react";
 import { useInView } from "motion/react";
 
+import { Panel } from "@/components/ui/panel";
 import { useAutoAdvance } from "@/hooks/useAutoAdvance";
 import { usePrefersReducedMotion } from "@/hooks/usePrefersReducedMotion";
 
@@ -13,7 +14,7 @@ import { SkillTabs } from "./skill-tabs";
 
 const ADVANCE_MS = 24000;
 
-export function SkillSpace() {
+export function SkillSpace({ children }: { children: ReactNode }) {
   const spaceRef = useRef<HTMLDivElement>(null);
   const isInView = useInView(spaceRef);
   const prefersReducedMotion = usePrefersReducedMotion();
@@ -41,10 +42,17 @@ export function SkillSpace() {
       onMouseLeave={() => setIsPaused(false)}
       onFocus={() => setIsPaused(true)}
       onBlur={() => setIsPaused(false)}
-      className="relative flex w-full flex-col items-center gap-6 pb-10 sm:gap-4 sm:pb-6"
+      className="relative grid items-center gap-x-20 gap-y-12 nav:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]"
     >
-      <SkillTabs selectedIndex={selectedIndex} onSelect={selectFolder} />
-      <SkillGlobe selectedIndex={selectedIndex} isRunning={isInView} />
+      <Panel className="max-nav:order-last">
+        <div className="light-below flex justify-center overflow-hidden rounded-[27px] py-10 nav:py-12">
+          <SkillGlobe selectedIndex={selectedIndex} isRunning={isInView} />
+        </div>
+      </Panel>
+      <div>
+        {children}
+        <SkillTabs selectedIndex={selectedIndex} onSelect={selectFolder} />
+      </div>
     </div>
   );
 }

@@ -7,7 +7,7 @@ export function TimelineEntry({ entry }: { entry: Job | School }) {
   const note = "note" in entry ? entry.note : undefined;
 
   return (
-    <li className="grid gap-x-10 gap-y-2 nav:grid-cols-[170px_minmax(0,1fr)]">
+    <li className="grid gap-x-10 gap-y-2 py-8 nav:grid-cols-[170px_minmax(0,1fr)]">
       <p className="text-[15px] text-quiet nav:pt-2.5">
         {date.start} to {date.end === "Present" ? "now" : date.end}
       </p>

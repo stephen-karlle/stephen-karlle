@@ -11,7 +11,7 @@ bun dev
 
 ## The look
 
-Related to [Krale Labs](https://kralelabs.com), with its own layout, in purple instead of silver. Headings are set in Newsreader, a serif, and text in Funnel Sans. The purple is `#8b5cf6`, and every color is a token in `src/app/globals.css`. Keyframes are in `src/app/motion.css`. Everything stays still for people who turn motion off.
+The materials of [Krale Labs](https://kralelabs.com) (brushed metal, outlined cards, badges, one soft light) in purple instead of silver, on a layout of its own. `.panel`, `.outlined`, `.glass` and `.badge` in `src/app/globals.css` make them. Headings are set in Newsreader, a serif, and text in Funnel Sans. The purple is `#8b5cf6`, and every color is a token in `src/app/globals.css`. Keyframes are in `src/app/motion.css`. Everything stays still for people who turn motion off.
 
 ## Where things live
 
@@ -22,8 +22,8 @@ src/
   features/
     layout/             header and footer
     home/               the order of the sections on the home page
-    hero/               the name, the rotating role and the compass
-    about/              the folder with jobs and schools
+    hero/               the name in brushed metal, its floor and the rotating role
+    about/              the card with jobs and schools
     skills/             the globe
     testimonials/ contact/
     projects/

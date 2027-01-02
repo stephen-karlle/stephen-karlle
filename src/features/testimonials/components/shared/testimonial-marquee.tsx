@@ -22,7 +22,7 @@ export function TestimonialMarquee() {
 
       <div aria-hidden className="flex flex-col">
         {ROWS.map(({ id, testimonials }) => (
-          <Marquee key={id} pauseOnHover className="[--duration:70s] motion-reduce:overflow-x-auto [--gap:1.125rem] last:-ml-40">
+          <Marquee key={id} pauseOnHover className="[--duration:70s] motion-reduce:overflow-x-auto py-3 [--gap:2.25rem] last:-ml-40">
             {testimonials.map((testimonial) => (
               <TestimonialCard key={testimonial.id} testimonial={testimonial} />
             ))}

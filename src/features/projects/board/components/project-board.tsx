@@ -62,7 +62,7 @@ export function ProjectBoard() {
         onFocus={() => setIsPaused(true)}
         onBlur={() => setIsPaused(false)}
         className={cn(
-          "project-board pointer-events-auto relative flex w-full shrink-0 rounded-xl bg-linear-to-r from-[#241e38] to-[#171424] ring-1 ring-gray-900 lg:h-[54rem] lg:w-[80rem] lg:scale-68 lg:animate-hologram lg:p-2 xl:scale-86 2xl:scale-95 motion-reduce:animate-none",
+          "project-board pointer-events-auto relative flex w-full shrink-0 rounded-xl bg-linear-165 from-[#353049] via-[#221f31] via-44% to-[#191724] ring-1 ring-brand-200/35 lg:h-[54rem] lg:w-[80rem] lg:scale-68 lg:animate-hologram lg:p-2 xl:scale-86 2xl:scale-95 motion-reduce:animate-none",
           !isInView && "[animation-play-state:paused] [&_*]:[animation-play-state:paused]",
         )}
       >
